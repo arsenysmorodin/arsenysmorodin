@@ -42,6 +42,12 @@ I'm shaping it around the problems I encounter in e-commerce, with a roadmap tha
 
 **Current technical direction:** TypeScript · Nuxt · Nitro/H3 · Bun · PostgreSQL · Supabase · Vercel.
 
+### [PRISM for Figma](https://github.com/arsenysmorodin/prism-figma)
+
+Upload selected Figma frames directly to product listings on Ozon and Wildberries. Arrange the photos in the order you want, then append them to the existing gallery or replace it in full.
+
+[Install the plugin for Figma Desktop on macOS or Windows](https://prism-figma.vercel.app/#install)
+
 ### VØLTEC
 <img src="https://img.shields.io/badge/PHYSICAL_PRODUCTS-BUSINESS_PARTNER-FFD21C?style=flat-square&amp;labelColor=151515" alt="VØLTEC: physical products business partner" />
 
