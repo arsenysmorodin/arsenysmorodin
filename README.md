@@ -79,10 +79,10 @@ A car-wash equipment and accessories business where I work on marketplace operat
       <p><strong>Python · NumPy · Matplotlib · librosa</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/arsenysmorodin/wb_price_parcer">Wildberries Price Parser</a></h3>
-      <p><img src="https://img.shields.io/badge/COMMERCE_TOOL-21262D?style=flat-square" alt="Commerce automation tool" /></p>
-      <p>An earlier command-line tool for collecting competitor prices and reporting minimum and average prices for selected products on Wildberries. Built around a practical marketplace workflow.</p>
-      <p><strong>JavaScript · Node.js · Puppeteer</strong></p>
+      <h3><a href="https://github.com/arsenysmorodin/prism-figma">PRISM for Figma</a></h3>
+      <p><img src="https://img.shields.io/badge/FIGMA_PLUGIN-21262D?style=flat-square" alt="Figma plugin" /></p>
+      <p>Enter a seller SKU once to find a product on Ozon and Wildberries. Upload selected Figma frames to the end of its photo gallery or replace the full gallery.</p>
+      <p><strong>JavaScript · Figma Plugin API · Supabase · Vercel</strong></p>
     </td>
   </tr>
 </table>
